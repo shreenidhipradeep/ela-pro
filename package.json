@@ -1,0 +1,8 @@
+{
+  "name": "elakkiya-portfolio",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "build": "node -e \"console.log('Static site: no build step required')\""
+  }
+}
